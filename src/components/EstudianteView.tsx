@@ -429,7 +429,7 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
               </div>
             </div>
 
-            {/* 2. Promedio Trimestral (40-40-20) */}
+            {/* 2. Promedio Trimestral (35-35-30) */}
             <div className="bg-blue-950/20 backdrop-blur-md border border-blue-500/20 p-4 md:p-5 rounded-2xl flex flex-col justify-between relative overflow-hidden">
               <div className="absolute top-0 right-0 p-3 opacity-10">
                 <GraduationCap className="w-14 h-14 text-blue-400" />
@@ -439,7 +439,7 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
                   2. Promedio Trimestral
                 </p>
                 <p className="text-xs text-blue-300/70 truncate mb-3 relative z-10">
-                  Ponderado (40% A1 + 40% A2 + 20% EF)
+                  Ponderado (35% A1 + 35% A2 + 30% EF)
                 </p>
               </div>
               <div className="flex items-baseline justify-between relative z-10">
@@ -727,16 +727,16 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
                 {studentData?.activeTrimestre}
               </span>
               <div className="flex flex-wrap items-center gap-2 text-xs font-mono">
-                <span className="px-2.5 py-1 rounded-md bg-blue-500/15 text-blue-300 border border-blue-500/30 font-semibold" title="Ponderación: 40%">
-                  APORTE 1 (40%): <strong className="text-white">{formatGrade(studentData?.averageAporte1)}</strong>
+                <span className="px-2.5 py-1 rounded-md bg-blue-500/15 text-blue-300 border border-blue-500/30 font-semibold" title="Ponderación: 35%">
+                  APORTE 1 (35%): <strong className="text-white">{formatGrade(studentData?.averageAporte1)}</strong>
                 </span>
                 <span className="text-slate-500 font-bold">+</span>
-                <span className="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold" title="Ponderación: 40%">
-                  APORTE 2 (40%): <strong className="text-white">{formatGrade(studentData?.averageAporte2)}</strong>
+                <span className="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-semibold" title="Ponderación: 35%">
+                  APORTE 2 (35%): <strong className="text-white">{formatGrade(studentData?.averageAporte2)}</strong>
                 </span>
                 <span className="text-slate-500 font-bold">+</span>
-                <span className="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-300 border border-purple-500/30 font-semibold" title="Ponderación: 20%">
-                  EVA. FINAL (20%): <strong className="text-white">{formatGrade(studentData?.averageEvaFinal)}</strong>
+                <span className="px-2.5 py-1 rounded-md bg-purple-500/15 text-purple-300 border border-purple-500/30 font-semibold" title="Ponderación: 30%">
+                  EVA. FINAL (30%): <strong className="text-white">{formatGrade(studentData?.averageEvaFinal)}</strong>
                 </span>
                 <span className="text-slate-500 font-bold">=</span>
                 <span className={`px-3 py-1 rounded-md font-bold text-sm ${studentData?.averageTrimestral !== null && studentData?.averageTrimestral! < 7 ? 'bg-rose-500/20 text-rose-300 border border-rose-500/40' : 'bg-emerald-500/20 text-emerald-300 border border-emerald-500/40'}`}>
@@ -781,7 +781,7 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
                     <span className="w-2.5 h-2.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)]"></span>
                     <h3 className="font-bold text-sm text-blue-300 tracking-wide">APORTE 1</h3>
                     <span className="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-blue-500/20 text-blue-300 border border-blue-500/30">
-                      40%
+                      35%
                     </span>
                   </div>
                   <div className="text-right">
@@ -856,7 +856,7 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.8)]"></span>
                     <h3 className="font-bold text-sm text-emerald-300 tracking-wide">APORTE 2</h3>
                     <span className="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">
-                      40%
+                      35%
                     </span>
                   </div>
                   <div className="text-right">
@@ -931,7 +931,7 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
                     <span className="w-2.5 h-2.5 rounded-full bg-purple-400 shadow-[0_0_8px_rgba(192,132,252,0.8)]"></span>
                     <h3 className="font-bold text-sm text-purple-300 tracking-wide">EVA. FINAL</h3>
                     <span className="text-[10px] uppercase font-mono px-2 py-0.5 rounded bg-purple-500/20 text-purple-300 border border-purple-500/30">
-                      20%
+                      30%
                     </span>
                   </div>
                   <div className="text-right">
@@ -968,14 +968,14 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
 
                           <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs bg-black/20 p-2.5 rounded-lg border border-white/5 font-mono">
                             <div>
-                              <span className="text-[9px] text-slate-500 block">Escrita</span>
+                              <span className="text-[9px] text-slate-500 block">{activity.hasGlobalization ? 'Escrita (70%)' : 'Escrita'}</span>
                               <span className="text-slate-300 font-medium">
                                 {grade?.originalGrade != null ? `${formatGrade(grade.originalGrade)}/${activity.maxScore || 10}` : '-'}
                               </span>
                             </div>
                             {activity.hasGlobalization && (
                               <div>
-                                <span className="text-[9px] text-slate-500 block">Glob. (20%)</span>
+                                <span className="text-[9px] text-slate-500 block">Glob. (30%)</span>
                                 <span className="text-purple-300 font-medium">
                                   {grade?.globalizationGrade != null ? `${formatGrade(grade.globalizationGrade)}/${activity.globalizationMaxScore || 10}` : '-'}
                                 </span>
@@ -1080,14 +1080,16 @@ export function EstudianteView({ onLogout, store }: EstudianteViewProps) {
 
                           <div className="bg-black/20 rounded-xl p-4 border border-white/5 grid grid-cols-2 md:grid-cols-4 gap-4 text-sm mt-3">
                             <div>
-                              <p className="text-xs text-slate-500 mb-1">{isEvalFinal ? 'Evaluación Escrita' : 'Nota Original'}</p>
+                              <p className="text-xs text-slate-500 mb-1">
+                                {isEvalFinal ? (activity.hasGlobalization ? 'Evaluación Escrita (70%)' : 'Evaluación Escrita') : 'Nota Original'}
+                              </p>
                               <p className="font-mono text-slate-300">
                                 {grade?.originalGrade != null ? `${formatGrade(grade.originalGrade)} / ${activity.maxScore || 10}` : '-'}
                               </p>
                             </div>
                             {isEvalFinal && activity.hasGlobalization && (
                               <div>
-                                <p className="text-xs text-slate-500 mb-1">Globalización (20%)</p>
+                                <p className="text-xs text-slate-500 mb-1">Globalización (30%)</p>
                                 <p className="font-mono text-slate-300">
                                   {grade?.globalizationGrade != null ? `${formatGrade(grade.globalizationGrade)} / ${activity.globalizationMaxScore || 10}` : '-'}
                                 </p>

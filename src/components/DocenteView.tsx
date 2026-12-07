@@ -1020,7 +1020,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                       <div className="flex items-center gap-1.5">
                         <span className="w-2 h-2 rounded-full bg-blue-400"></span>
                         <span className="text-xs font-bold text-blue-300 uppercase tracking-wide">APORTE 1</span>
-                        <span className="text-[10px] bg-blue-500/20 text-blue-300 px-1.5 py-0.2 rounded font-mono font-semibold">40%</span>
+                        <span className="text-[10px] bg-blue-500/20 text-blue-300 px-1.5 py-0.2 rounded font-mono font-semibold">35%</span>
                       </div>
                       <p className="text-xs text-slate-400 mt-1">
                         {trimesterActivitiesGrouped.aporte1.length} insumos registrados
@@ -1043,7 +1043,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                       <div className="flex items-center gap-1.5">
                         <span className="w-2 h-2 rounded-full bg-emerald-400"></span>
                         <span className="text-xs font-bold text-emerald-300 uppercase tracking-wide">APORTE 2</span>
-                        <span className="text-[10px] bg-emerald-500/20 text-emerald-300 px-1.5 py-0.2 rounded font-mono font-semibold">40%</span>
+                        <span className="text-[10px] bg-emerald-500/20 text-emerald-300 px-1.5 py-0.2 rounded font-mono font-semibold">35%</span>
                       </div>
                       <p className="text-xs text-slate-400 mt-1">
                         {trimesterActivitiesGrouped.aporte2.length} insumos registrados
@@ -1066,7 +1066,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                       <div className="flex items-center gap-1.5">
                         <span className="w-2 h-2 rounded-full bg-purple-400"></span>
                         <span className="text-xs font-bold text-purple-300 uppercase tracking-wide">EVA. FINAL</span>
-                        <span className="text-[10px] bg-purple-500/20 text-purple-300 px-1.5 py-0.2 rounded font-mono font-semibold">20%</span>
+                        <span className="text-[10px] bg-purple-500/20 text-purple-300 px-1.5 py-0.2 rounded font-mono font-semibold">30%</span>
                       </div>
                       <p className="text-xs text-slate-400 mt-1">
                         {trimesterActivitiesGrouped.evaFinal.length} evaluación registrada
@@ -1100,7 +1100,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                         >
                           <div className="flex items-center justify-center gap-2">
                             <span className="w-2 h-2 rounded-full bg-blue-400 shadow-[0_0_6px_rgba(96,165,250,0.8)]"></span>
-                            <span>APORTE 1 (40%)</span>
+                            <span>APORTE 1 (35%)</span>
                           </div>
                         </th>
 
@@ -1111,7 +1111,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                         >
                           <div className="flex items-center justify-center gap-2">
                             <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.8)]"></span>
-                            <span>APORTE 2 (40%)</span>
+                            <span>APORTE 2 (35%)</span>
                           </div>
                         </th>
 
@@ -1122,7 +1122,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                         >
                           <div className="flex items-center justify-center gap-2">
                             <span className="w-2 h-2 rounded-full bg-purple-400 shadow-[0_0_6px_rgba(192,132,252,0.8)]"></span>
-                            <span>EVA. FINAL (20%)</span>
+                            <span>EVA. FINAL (30%)</span>
                           </div>
                         </th>
 
@@ -1407,20 +1407,20 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                     onChange={(e) => setNewActivityComponent(e.target.value as EvaluationComponent)}
                     className="px-3 py-1.5 bg-[#0f172a] border border-white/10 rounded-md focus:outline-none focus:border-blue-500 text-sm text-slate-200 flex-1 min-w-[120px]"
                   >
-                    <option value="APORTE 1">APORTE 1 (40%)</option>
-                    <option value="APORTE 2">APORTE 2 (40%)</option>
-                    <option value="EVA. FINAL">EVA. FINAL (20%)</option>
+                    <option value="APORTE 1">APORTE 1 (35%)</option>
+                    <option value="APORTE 2">APORTE 2 (35%)</option>
+                    <option value="EVA. FINAL">EVA. FINAL (30%)</option>
                     <option value="SUPLETORIO">SUPLETORIO</option>
                   </select>
                   {isEvaFinal(newActivityComponent) && (
-                    <label className="flex items-center gap-2 text-sm text-slate-200">
+                    <label className="flex items-center gap-2 text-sm text-slate-200" title="Globalización 30% + Escrita 70%">
                       <input 
                         type="checkbox"
                         checked={newActivityHasGlobalization}
                         onChange={(e) => setNewActivityHasGlobalization(e.target.checked)}
                         className="rounded border-white/10 bg-black/40 text-blue-500 focus:ring-blue-500 focus:ring-offset-0"
                       />
-                      Con Globalización
+                      Con Globalización (30% / 70%)
                     </label>
                   )}
                   <input
@@ -1588,15 +1588,15 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                       <>
                         <th className="px-3 py-2 font-semibold text-center border-b border-l border-blue-500/30 bg-[#0f172a] text-blue-300 min-w-[95px]" rowSpan={2}>
                           Prom. Aporte 1<br/>
-                          <span className="text-[10px] text-blue-400/80 font-normal">(40%)</span>
+                          <span className="text-[10px] text-blue-400/80 font-normal">(35%)</span>
                         </th>
                         <th className="px-3 py-2 font-semibold text-center border-b border-l border-emerald-500/30 bg-[#0f172a] text-emerald-300 min-w-[95px]" rowSpan={2}>
                           Prom. Aporte 2<br/>
-                          <span className="text-[10px] text-emerald-400/80 font-normal">(40%)</span>
+                          <span className="text-[10px] text-emerald-400/80 font-normal">(35%)</span>
                         </th>
                         <th className="px-3 py-2 font-semibold text-center border-b border-l border-purple-500/30 bg-[#0f172a] text-purple-300 min-w-[95px]" rowSpan={2}>
                           Prom. Eva. Final<br/>
-                          <span className="text-[10px] text-purple-400/80 font-normal">(20%)</span>
+                          <span className="text-[10px] text-purple-400/80 font-normal">(30%)</span>
                         </th>
                       </>
                     ) : (
@@ -1616,8 +1616,8 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                       const hasGlob = isEvalFinal && activity.hasGlobalization;
                       return (
                       <React.Fragment key={'sub-'+activity.id}>
-                        {hasGlob && <th className="px-2 py-2 font-semibold text-center border-b border-white/5 bg-[#0f172a] min-w-[70px]">Glob.</th>}
-                        <th className="px-2 py-2 font-semibold text-center border-b border-white/5 bg-[#0f172a] min-w-[80px]">{isEvalFinal ? 'Escrita' : 'Orig.'}</th>
+                        {hasGlob && <th className="px-2 py-2 font-semibold text-center border-b border-white/5 bg-[#0f172a] min-w-[75px]" title="30% del total">Glob. (30%)</th>}
+                        <th className="px-2 py-2 font-semibold text-center border-b border-white/5 bg-[#0f172a] min-w-[85px]" title={hasGlob ? '70% del total' : undefined}>{isEvalFinal ? (hasGlob ? 'Escrita (70%)' : 'Escrita') : 'Orig.'}</th>
                         <th className="px-2 py-2 font-semibold text-center border-b border-r border-white/5 bg-[#0f172a] min-w-[70px] text-blue-400/70">Eq. 10</th>
                         {isEvalFinal && (
                           <>
@@ -1985,9 +1985,9 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                     onChange={(e) => setEditComponent(e.target.value as EvaluationComponent)}
                     className="w-full px-3 py-2 bg-black/40 border border-white/10 rounded-lg text-sm text-slate-200 focus:outline-none focus:border-blue-500 font-semibold"
                   >
-                    <option value="APORTE 1">APORTE 1 (40%)</option>
-                    <option value="APORTE 2">APORTE 2 (40%)</option>
-                    <option value="EVA. FINAL">EVA. FINAL (20%)</option>
+                    <option value="APORTE 1">APORTE 1 (35%)</option>
+                    <option value="APORTE 2">APORTE 2 (35%)</option>
+                    <option value="EVA. FINAL">EVA. FINAL (30%)</option>
                     <option value="SUPLETORIO">SUPLETORIO</option>
                   </select>
                 </div>
@@ -2029,7 +2029,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                         onChange={(e) => setEditHasGlobalization(e.target.checked)}
                         className="rounded border-white/10 bg-black/40 text-purple-500 focus:ring-purple-500"
                       />
-                      <span className="text-xs font-semibold">Con Globalización (20%)</span>
+                      <span className="text-xs font-semibold">Con Globalización (30% Glob. / 70% Escrita)</span>
                     </label>
                   </div>
                 )}
@@ -2291,15 +2291,15 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
                       <>
                         <th className="px-3 py-3 font-bold text-center border-b border-r border-blue-500/30 bg-blue-950/50 text-blue-300 min-w-[120px]">
                           Prom. APORTE 1<br/>
-                          <span className="text-[10px] text-blue-400/80 font-normal">(40%)</span>
+                          <span className="text-[10px] text-blue-400/80 font-normal">(35%)</span>
                         </th>
                         <th className="px-3 py-3 font-bold text-center border-b border-r border-emerald-500/30 bg-emerald-950/50 text-emerald-300 min-w-[120px]">
                           Prom. APORTE 2<br/>
-                          <span className="text-[10px] text-emerald-400/80 font-normal">(40%)</span>
+                          <span className="text-[10px] text-emerald-400/80 font-normal">(35%)</span>
                         </th>
                         <th className="px-3 py-3 font-bold text-center border-b border-r border-purple-500/30 bg-purple-950/50 text-purple-300 min-w-[120px]">
                           Prom. EVA. FINAL<br/>
-                          <span className="text-[10px] text-purple-400/80 font-normal">(20%)</span>
+                          <span className="text-[10px] text-purple-400/80 font-normal">(30%)</span>
                         </th>
                         <th className="px-4 py-3 font-bold text-center border-b border-r border-indigo-500/40 bg-indigo-950/70 text-indigo-200 min-w-[150px]">
                           PROMEDIO TRIMESTRAL<br/>
@@ -2503,7 +2503,7 @@ export function DocenteView({ onLogout, store, teacherCode }: DocenteViewProps) 
             {/* Footer */}
             <div className="px-5 py-3 bg-white/5 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs text-slate-400 shrink-0">
               <p>
-                ℹ El <b>Promedio Trimestral</b> consolida los tres aportes ponderados: <b>40% Aporte 1</b> + <b>40% Aporte 2</b> + <b>20% Eva. Final</b>.
+                ℹ El <b>Promedio Trimestral</b> consolida los tres aportes ponderados: <b>35% Aporte 1</b> + <b>35% Aporte 2</b> + <b>30% Eva. Final</b>.
               </p>
               <div className="flex items-center gap-3">
                 <button

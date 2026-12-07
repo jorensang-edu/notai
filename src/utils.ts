@@ -35,7 +35,7 @@ export function computeCompositeOriginal(
     const globEq10 = globalization != null ? convertTo10(globalization, globalizationMaxScore) : null;
     if (writtenEq10 !== null) {
       if (globEq10 !== null) {
-        return Math.trunc(((globEq10 * 0.2) + (writtenEq10 * 0.8)) * 100) / 100;
+        return Math.trunc(((globEq10 * 0.3) + (writtenEq10 * 0.7)) * 100) / 100;
       } else {
         return writtenEq10;
       }
@@ -110,8 +110,8 @@ export function isEvaFinal(component?: string | null): boolean {
 export const APORTE_STYLES = {
   'APORTE 1': {
     name: 'APORTE 1',
-    weight: '40%',
-    weightNum: 0.40,
+    weight: '35%',
+    weightNum: 0.35,
     textColor: 'text-blue-400',
     bgColor: 'bg-blue-500/10',
     borderColor: 'border-blue-500/30',
@@ -121,8 +121,8 @@ export const APORTE_STYLES = {
   },
   'APORTE 2': {
     name: 'APORTE 2',
-    weight: '40%',
-    weightNum: 0.40,
+    weight: '35%',
+    weightNum: 0.35,
     textColor: 'text-emerald-400',
     bgColor: 'bg-emerald-500/10',
     borderColor: 'border-emerald-500/30',
@@ -132,8 +132,8 @@ export const APORTE_STYLES = {
   },
   'EVA. FINAL': {
     name: 'EVA. FINAL',
-    weight: '20%',
-    weightNum: 0.20,
+    weight: '30%',
+    weightNum: 0.30,
     textColor: 'text-purple-300',
     bgColor: 'bg-purple-500/10',
     borderColor: 'border-purple-500/30',
@@ -677,16 +677,16 @@ export function calculateTrimestralAverage(
   let weightSum = 0;
 
   if (p1 !== null) {
-    totalWeighted += p1 * 0.40;
-    weightSum += 0.40;
+    totalWeighted += p1 * 0.35;
+    weightSum += 0.35;
   }
   if (p2 !== null) {
-    totalWeighted += p2 * 0.40;
-    weightSum += 0.40;
+    totalWeighted += p2 * 0.35;
+    weightSum += 0.35;
   }
   if (pf !== null) {
-    totalWeighted += pf * 0.20;
-    weightSum += 0.20;
+    totalWeighted += pf * 0.30;
+    weightSum += 0.30;
   }
 
   if (weightSum === 0) return null;
