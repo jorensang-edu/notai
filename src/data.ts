@@ -67,7 +67,6 @@ export const STUDENTS_DATA = [
   { code: '03328', name: 'MONTAÑA BARBA ALVARO', course: '2 BACH. B', level: 'Bachillerato' },
   { code: '03386', name: 'MOROCHO JIMENEZ ESTEBAN JOSE', course: '2 BACH. B', level: 'Bachillerato' },
   { code: '03327', name: 'REYES DAVILA JULIAN SAUL', course: '2 BACH. B', level: 'Bachillerato' },
-  { code: '02352', name: 'ROJAS ALVARADO JUAN FRANCISCO', course: '2 BACH. B', level: 'Bachillerato' },
   { code: '03240', name: 'TORRES MINUCHE JUAN CARLOS', course: '2 BACH. B', level: 'Bachillerato' },
   { code: '02806', name: 'TOSI TELLO JULIANA FRANCESCA', course: '2 BACH. B', level: 'Bachillerato' },
 
