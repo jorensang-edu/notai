@@ -249,24 +249,7 @@ export function RoleSelection({ onSelectRole, onOpenEmailConfig }: RoleSelection
           </span>
         </button>
 
-        {/* Card 2: Módulo de Tutoría */}
-        <button
-          onClick={handleTutorClick}
-          className="flex flex-col items-center p-7 bg-white/5 backdrop-blur-md rounded-2xl shadow-lg border border-white/10 hover:border-purple-500/50 hover:bg-white/10 transition-all duration-300 group text-center relative"
-        >
-          <div className="bg-purple-500/20 p-5 rounded-2xl mb-5 border border-purple-500/30 group-hover:scale-110 transition-transform duration-300">
-            <ShieldCheck className="w-12 h-12 text-purple-400" />
-          </div>
-          <h2 className="text-xl font-bold text-slate-100 mb-2">Módulo de Tutoría</h2>
-          <p className="text-slate-400 text-xs leading-relaxed">
-            Vista consolidada de todas las materias, alertas por notas 0/10 o &lt; 7/10 y descarga de historial.
-          </p>
-          <span className="mt-4 text-[10px] text-purple-400 font-semibold tracking-wider uppercase">
-            Matriz de Códigos Tutores
-          </span>
-        </button>
-
-        {/* Card 3: Portal Estudiante */}
+        {/* Card 2: Portal Estudiante */}
         <button
           onClick={handleStudentClick}
           className="flex flex-col items-center p-7 bg-white/5 backdrop-blur-md rounded-2xl shadow-lg border border-white/10 hover:border-emerald-500/50 hover:bg-white/10 transition-all duration-300 group text-center relative"
@@ -280,6 +263,23 @@ export function RoleSelection({ onSelectRole, onOpenEmailConfig }: RoleSelection
           </p>
           <span className="mt-4 text-[10px] text-emerald-400 font-semibold tracking-wider uppercase">
             Acceso Estudiantes, Docentes y Tutores
+          </span>
+        </button>
+
+        {/* Card 3: Módulo de Tutoría */}
+        <button
+          onClick={handleTutorClick}
+          className="flex flex-col items-center p-7 bg-white/5 backdrop-blur-md rounded-2xl shadow-lg border border-white/10 hover:border-purple-500/50 hover:bg-white/10 transition-all duration-300 group text-center relative"
+        >
+          <div className="bg-purple-500/20 p-5 rounded-2xl mb-5 border border-purple-500/30 group-hover:scale-110 transition-transform duration-300">
+            <ShieldCheck className="w-12 h-12 text-purple-400" />
+          </div>
+          <h2 className="text-xl font-bold text-slate-100 mb-2">Módulo de Tutoría</h2>
+          <p className="text-slate-400 text-xs leading-relaxed">
+            Vista consolidada de todas las materias, alertas por notas 0/10 o &lt; 7/10 y descarga de historial.
+          </p>
+          <span className="mt-4 text-[10px] text-purple-400 font-semibold tracking-wider uppercase">
+            Matriz de Códigos Tutores
           </span>
         </button>
       </div>
